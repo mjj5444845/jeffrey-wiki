@@ -115,10 +115,15 @@ static dynamic-route parameters, and unoptimized images enabled for static hosti
 Verify exports with `NEXT_PUBLIC_BASE_PATH=/jeffrey-wiki npm run build`, checking
 that internal links and image/style/script assets resolve under that prefix.
 `vercel.json` disables Git-triggered Vercel deployments; existing deployments
-remain until removed in Vercel. It also defines permanent redirects from every
-path on `jeffreywiki.site` and `www.jeffreywiki.site` to the current homepage at
-`https://mjj5444845.github.io/jeffrey-wiki/`. These redirect changes require a
-manual production deployment in Vercel; a Git push alone does not activate them.
-Ensure both domains point to Vercel and remove any conflicting domain-level
-redirect before verifying the deployed rules. README intentionally remains
-minimal; deployment details belong here.
+remain until removed in Vercel. Live redirects use Vercel project-level routing
+rules named `Legacy apex homepage redirect` and `Legacy www homepage redirect`.
+They permanently redirect every path on `jeffreywiki.site` and
+`www.jeffreywiki.site` to `https://mjj5444845.github.io/jeffrey-wiki/` with status
+308. Project-level rules take effect when published, without a new application
+deployment, and take precedence over deployment configuration routes.
+`vercel.json` retains equivalent redirects as a repository fallback; changing
+those rules requires a manual production deployment to activate them. A Git
+push alone does not update Vercel. Keep both sets of rules consistent, ensure
+both domains point to Vercel, and verify the final destination from each domain.
+An existing apex-to-www redirect may remain if both domains reach the intended
+homepage. README intentionally remains minimal; deployment details belong here.
