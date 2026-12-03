@@ -26,6 +26,8 @@ In globally deployed and cross-cultural contexts, multilingual capability is a k
 
 Beyond the core focus on Embodied AI, Junjie Ma has engaged with a wider range of projects across Human-Computer Interaction. These projects do not fall neatly under the themes of Expression Mechanisms, Cultural AI, or Multilingualism, yet each reflects a genuine curiosity about how people interact with technology and with one another through it. Topics explored include peer production and collaborative knowledge construction, algorithmic and model efficiency in sociotechnical systems, data engineering practices, and bias in data and computational models. Taken together, they reflect an interest in HCI as a broad and pluralistic discipline — one in which diverse problems, methods, and communities of practice continually inform one another.
 
+His computing education work includes [[NKI Teaching Lab]], accepted to SIGCSE TS 2027, which introduces a simulator-based toolchain for learning AI accelerator programming without specialized hardware.
+
 ## Advisors and Affiliations
 
 | Role | Person / Institution |
@@ -37,5 +39,6 @@ Beyond the core focus on Embodied AI, Junjie Ma has engaged with a wider range o
 
 - [[Publications]] — Papers and projects arising from this work
 - [[You Really Didnt Get That|You Really Didn't Get That?]] — Social pragmatic inference in Chinese online discourse
+- [[NKI Teaching Lab]] — Computing education tools for AI accelerator programming
 - [[Teaching]] — Courses related to these themes
 - [[Home]] — Back to main page
