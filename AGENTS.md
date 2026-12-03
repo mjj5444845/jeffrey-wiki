@@ -95,6 +95,11 @@ Keep personal permissions, absolute machine paths, generated files, and credenti
 out of Git. Keep setup and maintenance instructions in this guide; README stays
 limited to the personal-homepage description, LLM Wiki inspiration, and MIT license.
 
+After completing any code, content, or documentation update and passing the
+relevant checks, commit the task's changes and push to `origin` on the current
+branch before reporting completion. Do not ask for push confirmation; honor any
+explicit request to keep changes local. Exclude unrelated pre-existing changes.
+Report the commit and push result, resolving or clearly reporting any blocker.
 
 ## GitHub Pages deployment
 
