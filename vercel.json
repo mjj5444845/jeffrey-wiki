@@ -2,5 +2,19 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "git": {
     "deploymentEnabled": false
-  }
+  },
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [{ "type": "host", "value": "jeffreywiki.site" }],
+      "destination": "https://mjj5444845.github.io/jeffrey-wiki/",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [{ "type": "host", "value": "www.jeffreywiki.site" }],
+      "destination": "https://mjj5444845.github.io/jeffrey-wiki/",
+      "permanent": true
+    }
+  ]
 }

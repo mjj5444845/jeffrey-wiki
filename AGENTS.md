@@ -115,5 +115,10 @@ static dynamic-route parameters, and unoptimized images enabled for static hosti
 Verify exports with `NEXT_PUBLIC_BASE_PATH=/jeffrey-wiki npm run build`, checking
 that internal links and image/style/script assets resolve under that prefix.
 `vercel.json` disables Git-triggered Vercel deployments; existing deployments
-remain until removed in Vercel. README intentionally remains minimal; deployment
-details belong here.
+remain until removed in Vercel. It also defines permanent redirects from every
+path on `jeffreywiki.site` and `www.jeffreywiki.site` to the current homepage at
+`https://mjj5444845.github.io/jeffrey-wiki/`. These redirect changes require a
+manual production deployment in Vercel; a Git push alone does not activate them.
+Ensure both domains point to Vercel and remove any conflicting domain-level
+redirect before verifying the deployed rules. README intentionally remains
+minimal; deployment details belong here.
